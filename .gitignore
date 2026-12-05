@@ -3,5 +3,6 @@ node_modules/
 .angular/
 dist/
 *.jar
-journaux/
+/journaux/
 .idea/
+.DS_Store
